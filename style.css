@@ -1,0 +1,43 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+@font-face {
+  font-family: 'AIRLOCK'; /* Give your font any name you like */
+  src: url(Fonts/AIRLOCK.ttf) ;
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Ensures text remains visible during font load */
+}
+
+
+/* Container that holds the ExpLABS Logo and the adjacent text */
+        .content-container {
+            display: flex;             /* Activates Flexbox */
+            align-items: center;       /* Vertically centers the text and image */
+            gap: 20px;                 /* Adds space between the image and text */
+        }
+
+        /* Optional: Style the image to control its size */
+        .content-container img {
+            width: 150px;              /* Sets a fixed width */
+            height: auto;              /* Keeps the image proportions */
+            border-radius: 8px;        /* Optional rounded corners */
+        }
+
+
+body {
+  background-color: white;
+  color: black;
+  font-family: 'AIRLOCK', serif;
+}
+
+
+
+
+h1 {
+  font-family: 'AIRLOCK', Verdana;
+  font-size: 2.5rem;
+  font-weight: normal;
+}
+
