@@ -4,7 +4,7 @@
 
 @font-face {
   font-family: 'AIRLOCK'; /* Give your font any name you like */
-  src: url(Fonts/AIRLOCK.ttf) ;
+  src: url(Fonts/AIRLOCK.ttf);
   font-weight: normal;
   font-style: normal;
   font-display: swap; /* Ensures text remains visible during font load */
