@@ -1,0 +1,76 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+@font-face {
+  font-family: 'AIRLOCK'; /* Give your font any name you like */
+  src: url(Fonts/AIRLOCK.ttf) ;
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Ensures text remains visible during font load */
+}
+@font-face {
+  font-family: 'ERFAlantetaGothic-Medium'; /* Give your font any name you like */
+  src: url(Fonts/ERFAlantetaGothic-Medium.otf) ;
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Ensures text remains visible during font load */
+}
+
+/* Container that holds the ExpLABS Logo and the adjacent text */
+        .title-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            padding-left: 50px;
+            padding-top: 20px;
+            padding-bottom: 0px; 
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        .title-container img {
+            width: 135px;
+            height: auto;
+            border-radius: 4px;
+            border: 5px solid yellow;
+        }
+
+        .title-container h1 {
+            margin: 0;
+        }
+
+
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('Photos/bgimg.jpg');
+  color: rgb(255, 255, 0);
+  font-family: 'ERFAlantetaGothic-Medium', serif;
+}
+
+.box {
+  /* Black background with 0.6 (60%) opacity */
+  background-color: rgba(0, 0, 0, 0.6);
+  
+  /* Styling for the text and box */
+  color: rgb(255, 255, 0); /* yellow text */
+  font-family: 'ERFAlantetaGothic-Medium', Verdana, sans-serif;
+  font-size: 30px;
+  padding: 5px;
+  border-radius: 10px;
+  max-width: 2000px;
+  max-height: 150px;
+  text-align: center;
+}
+
+
+h1 {
+  font-family: 'AIRLOCK', Verdana;
+  font-size: 80px;
+  font-weight: normal;
+}
+
+p {
+  font-family: 'ERFAlantetaGothic-Medium', Verdana;
+  font-size: 50px;
+  font-weight: normal;
+}
