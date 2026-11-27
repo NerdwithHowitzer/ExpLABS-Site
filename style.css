@@ -30,6 +30,20 @@ body {
   background-color: white;
   color: black;
   font-family: 'AIRLOCK', serif;
+   
+  background-image: url('Photos/bgimg.jpg');
+  
+  /* Optional: Prevents the image from repeating like a tile */
+  background-repeat: no-repeat;
+  
+  /* Optional: Stretches the image to cover the entire screen */
+  background-size: cover;
+  
+  /* Optional: Centers the image on the screen */
+  background-position: center;
+  
+  /* Optional: Keeps the background fixed in place while scrolling */
+  background-attachment: fixed;
 }
 
 
